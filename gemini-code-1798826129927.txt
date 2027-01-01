@@ -1,8 +1,0 @@
-wedding-invite/
-├── index.html          ← The entire interactive invite (I will generate this for you)
-├── music.mp3           ← Your 30–60 sec looping instrumental track
-├── preview.jpg         ← 1200×630 px couple/title card (shows up when shared on WhatsApp)
-└── images/
-    ├── bg.webp         ← Vertical background artwork
-    ├── photo1.webp     ← Couple photo 1
-    └── photo2.webp     ← Couple photo 2
